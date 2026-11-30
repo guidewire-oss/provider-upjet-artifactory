@@ -6,64 +6,54 @@
 
 package v1alpha1
 
-import xpv1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+import xpv2 "github.com/crossplane/crossplane/apis/v2/core/v2"
 
 // GetCondition of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *ArtifactoryUser) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *ArtifactoryUser) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *ArtifactoryUser) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetProviderConfigReference() *xpv1.Reference {
+func (mg *ArtifactoryUser) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this ArtifactoryUser.
-func (mg *ArtifactoryUser) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *ArtifactoryUser) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetConditions(c ...xpv1.Condition) {
+func (mg *ArtifactoryUser) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *ArtifactoryUser) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *ArtifactoryUser) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *ArtifactoryUser) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this ArtifactoryUser.
-func (mg *ArtifactoryUser) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *ArtifactoryUser) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }

@@ -19,7 +19,6 @@ import (
 	v1alpha1user "github.com/myorg/provider-jfrogartifactory/apis/user/v1alpha1"
 	corev1 "k8s.io/api/core/v1"
 
-	"github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"k8s.io/apimachinery/pkg/runtime"
@@ -36,7 +35,7 @@ var rtReadClient rt.ArtifactoryServicesManager
 var rtWriteClient rt.ArtifactoryServicesManager
 var k8sClient client.Client
 
-var _ = ginkgo.SynchronizedBeforeSuite(func() {
+var _ = SynchronizedBeforeSuite(func() {
 	// Applying provider configs
 	outsb := strings.Builder{}
 	errsb := strings.Builder{}
@@ -113,7 +112,7 @@ var _ = ginkgo.SynchronizedBeforeSuite(func() {
 	Expect(k8sClient).NotTo(BeNil())
 })
 
-var _ = ginkgo.SynchronizedAfterSuite(func() {}, func() {
+var _ = SynchronizedAfterSuite(func() {}, func() {
 	// Deleting provider configs
 	outsb := strings.Builder{}
 	errsb := strings.Builder{}
