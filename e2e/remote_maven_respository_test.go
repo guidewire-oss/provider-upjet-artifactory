@@ -7,7 +7,7 @@ import (
 	"path"
 	"strings"
 
-	v1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+	v1 "github.com/crossplane/crossplane/apis/v2/core/v2"
 	rtServices "github.com/jfrog/jfrog-client-go/artifactory/services"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -35,7 +35,7 @@ var _ = Describe("RemoteMavenRepository", func() {
 				ForProvider: v1alpha1.LocalMavenRepositoryParameters{
 					Description: ptr.To("Test Local Maven Repository"),
 				},
-				ResourceSpec: v1.ResourceSpec{
+				ClusterManagedResourceSpec: v1.ClusterManagedResourceSpec{
 					ProviderConfigReference: &v1.Reference{
 						Name: "my-artifactory-providerconfig-write",
 					},
@@ -121,7 +121,7 @@ var _ = Describe("RemoteMavenRepository", func() {
 							},
 						},
 					},
-					ResourceSpec: v1.ResourceSpec{
+					ClusterManagedResourceSpec: v1.ClusterManagedResourceSpec{
 						ProviderConfigReference: &v1.Reference{
 							Name: "my-artifactory-providerconfig-read",
 						},
@@ -203,7 +203,7 @@ var _ = Describe("RemoteMavenRepository", func() {
 							},
 						},
 					},
-					ResourceSpec: v1.ResourceSpec{
+					ClusterManagedResourceSpec: v1.ClusterManagedResourceSpec{
 						ProviderConfigReference: &v1.Reference{
 							Name: "my-artifactory-providerconfig-read",
 						},
@@ -285,7 +285,7 @@ var _ = Describe("RemoteMavenRepository", func() {
 							},
 						},
 					},
-					ResourceSpec: v1.ResourceSpec{
+					ClusterManagedResourceSpec: v1.ClusterManagedResourceSpec{
 						ProviderConfigReference: &v1.Reference{
 							Name: "my-artifactory-providerconfig-read",
 						},
