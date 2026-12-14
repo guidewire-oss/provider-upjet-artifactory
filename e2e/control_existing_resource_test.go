@@ -3,9 +3,8 @@ package e2e_test
 import (
 	"fmt"
 
-	v1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+	v1 "github.com/crossplane/crossplane/apis/v2/core/v2"
 	"github.com/jfrog/jfrog-client-go/artifactory/services"
-	rtServices "github.com/jfrog/jfrog-client-go/artifactory/services"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	corev1 "k8s.io/api/core/v1"
@@ -34,7 +33,7 @@ var _ = Describe("Assume control of an existing resource", func() {
 			})
 
 			By("Verifying the repository exists in Artifactory")
-			repoDetails := rtServices.RepositoryDetails{}
+			repoDetails := services.RepositoryDetails{}
 			err = rtWriteClient.GetRepository(repoName, &repoDetails)
 			Expect(err).NotTo(HaveOccurred())
 			Expect(repoDetails.Key).To(Equal(repoName))
@@ -51,7 +50,7 @@ var _ = Describe("Assume control of an existing resource", func() {
 					ForProvider: v1alpha1.LocalNpmRepositoryParameters{
 						Description: ptr.To("Test Local Npm Repository"),
 					},
-					ResourceSpec: v1.ResourceSpec{
+					ClusterManagedResourceSpec: v1.ClusterManagedResourceSpec{
 						ProviderConfigReference: &v1.Reference{
 							Name: "my-artifactory-providerconfig-write",
 						},

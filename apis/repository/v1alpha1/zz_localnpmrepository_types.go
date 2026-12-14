@@ -10,7 +10,7 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 
-	v1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+	v2 "github.com/crossplane/crossplane/apis/v2/core/v2"
 )
 
 type LocalNpmRepositoryInitParameters struct {
@@ -177,8 +177,8 @@ type LocalNpmRepositoryParameters struct {
 
 // LocalNpmRepositorySpec defines the desired state of LocalNpmRepository
 type LocalNpmRepositorySpec struct {
-	v1.ResourceSpec `json:",inline"`
-	ForProvider     LocalNpmRepositoryParameters `json:"forProvider"`
+	v2.ClusterManagedResourceSpec `json:",inline"`
+	ForProvider                   LocalNpmRepositoryParameters `json:"forProvider"`
 	// THIS IS A BETA FIELD. It will be honored
 	// unless the Management Policies feature flag is disabled.
 	// InitProvider holds the same fields as ForProvider, with the exception
@@ -194,8 +194,8 @@ type LocalNpmRepositorySpec struct {
 
 // LocalNpmRepositoryStatus defines the observed state of LocalNpmRepository.
 type LocalNpmRepositoryStatus struct {
-	v1.ResourceStatus `json:",inline"`
-	AtProvider        LocalNpmRepositoryObservation `json:"atProvider,omitempty"`
+	v2.ManagedResourceStatus `json:",inline"`
+	AtProvider               LocalNpmRepositoryObservation `json:"atProvider,omitempty"`
 }
 
 // +kubebuilder:object:root=true

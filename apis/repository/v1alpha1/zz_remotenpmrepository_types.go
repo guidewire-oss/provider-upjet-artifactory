@@ -10,7 +10,7 @@ import (
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 
-	v1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+	v2 "github.com/crossplane/crossplane/apis/v2/core/v2"
 )
 
 type RemoteNpmRepositoryContentSynchronisationInitParameters struct {
@@ -139,7 +139,7 @@ type RemoteNpmRepositoryInitParameters struct {
 	// If set, Artifactory does not try to fetch remote artifacts. Only locally-cached artifacts are retrieved.
 	Offline *bool `json:"offline,omitempty" tf:"offline,omitempty"`
 
-	PasswordSecretRef *v1.SecretKeySelector `json:"passwordSecretRef,omitempty" tf:"-"`
+	PasswordSecretRef *v2.SecretKeySelector `json:"passwordSecretRef,omitempty" tf:"-"`
 
 	// Setting Priority Resolution takes precedence over the resolution order when resolving virtual repositories. Setting repositories with priority will cause metadata to be merged only from repositories set with a priority. If a package is not found in those repositories, Artifactory will merge from repositories marked as non-priority.
 	PriorityResolution *bool `json:"priorityResolution,omitempty" tf:"priority_resolution,omitempty"`
@@ -429,7 +429,7 @@ type RemoteNpmRepositoryParameters struct {
 	Offline *bool `json:"offline,omitempty" tf:"offline,omitempty"`
 
 	// +kubebuilder:validation:Optional
-	PasswordSecretRef *v1.SecretKeySelector `json:"passwordSecretRef,omitempty" tf:"-"`
+	PasswordSecretRef *v2.SecretKeySelector `json:"passwordSecretRef,omitempty" tf:"-"`
 
 	// Setting Priority Resolution takes precedence over the resolution order when resolving virtual repositories. Setting repositories with priority will cause metadata to be merged only from repositories set with a priority. If a package is not found in those repositories, Artifactory will merge from repositories marked as non-priority.
 	// +kubebuilder:validation:Optional
@@ -502,8 +502,8 @@ type RemoteNpmRepositoryParameters struct {
 
 // RemoteNpmRepositorySpec defines the desired state of RemoteNpmRepository
 type RemoteNpmRepositorySpec struct {
-	v1.ResourceSpec `json:",inline"`
-	ForProvider     RemoteNpmRepositoryParameters `json:"forProvider"`
+	v2.ClusterManagedResourceSpec `json:",inline"`
+	ForProvider                   RemoteNpmRepositoryParameters `json:"forProvider"`
 	// THIS IS A BETA FIELD. It will be honored
 	// unless the Management Policies feature flag is disabled.
 	// InitProvider holds the same fields as ForProvider, with the exception
@@ -519,8 +519,8 @@ type RemoteNpmRepositorySpec struct {
 
 // RemoteNpmRepositoryStatus defines the observed state of RemoteNpmRepository.
 type RemoteNpmRepositoryStatus struct {
-	v1.ResourceStatus `json:",inline"`
-	AtProvider        RemoteNpmRepositoryObservation `json:"atProvider,omitempty"`
+	v2.ManagedResourceStatus `json:",inline"`
+	AtProvider               RemoteNpmRepositoryObservation `json:"atProvider,omitempty"`
 }
 
 // +kubebuilder:object:root=true

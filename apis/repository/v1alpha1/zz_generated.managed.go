@@ -6,424 +6,354 @@
 
 package v1alpha1
 
-import xpv1 "github.com/crossplane/crossplane-runtime/apis/common/v1"
+import xpv2 "github.com/crossplane/crossplane/apis/v2/core/v2"
 
 // GetCondition of this GenericRepository.
-func (mg *GenericRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *GenericRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this GenericRepository.
-func (mg *GenericRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *GenericRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this GenericRepository.
-func (mg *GenericRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *GenericRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this GenericRepository.
-func (mg *GenericRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *GenericRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this GenericRepository.
-func (mg *GenericRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this GenericRepository.
-func (mg *GenericRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *GenericRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this GenericRepository.
-func (mg *GenericRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *GenericRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this GenericRepository.
-func (mg *GenericRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *GenericRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this GenericRepository.
-func (mg *GenericRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *GenericRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this GenericRepository.
-func (mg *GenericRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *GenericRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this GenericRepository.
-func (mg *GenericRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this GenericRepository.
-func (mg *GenericRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *GenericRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *LocalMavenRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *LocalMavenRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *LocalMavenRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *LocalMavenRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this LocalMavenRepository.
-func (mg *LocalMavenRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *LocalMavenRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *LocalMavenRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *LocalMavenRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *LocalMavenRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *LocalMavenRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this LocalMavenRepository.
-func (mg *LocalMavenRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *LocalMavenRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *LocalNpmRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *LocalNpmRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *LocalNpmRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *LocalNpmRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this LocalNpmRepository.
-func (mg *LocalNpmRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *LocalNpmRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *LocalNpmRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *LocalNpmRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *LocalNpmRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *LocalNpmRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this LocalNpmRepository.
-func (mg *LocalNpmRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *LocalNpmRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *RemoteMavenRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *RemoteMavenRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *RemoteMavenRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *RemoteMavenRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *RemoteMavenRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *RemoteMavenRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *RemoteMavenRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *RemoteMavenRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *RemoteMavenRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this RemoteMavenRepository.
-func (mg *RemoteMavenRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *RemoteMavenRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *RemoteNpmRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *RemoteNpmRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *RemoteNpmRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *RemoteNpmRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *RemoteNpmRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *RemoteNpmRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *RemoteNpmRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *RemoteNpmRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *RemoteNpmRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this RemoteNpmRepository.
-func (mg *RemoteNpmRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *RemoteNpmRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *VirtualMavenRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *VirtualMavenRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *VirtualMavenRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *VirtualMavenRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *VirtualMavenRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *VirtualMavenRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *VirtualMavenRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *VirtualMavenRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *VirtualMavenRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this VirtualMavenRepository.
-func (mg *VirtualMavenRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *VirtualMavenRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
 
 // GetCondition of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetCondition(ct xpv1.ConditionType) xpv1.Condition {
+func (mg *VirtualNpmRepository) GetCondition(ct xpv2.ConditionType) xpv2.Condition {
 	return mg.Status.GetCondition(ct)
 }
 
 // GetDeletionPolicy of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetDeletionPolicy() xpv1.DeletionPolicy {
+func (mg *VirtualNpmRepository) GetDeletionPolicy() xpv2.DeletionPolicy {
 	return mg.Spec.DeletionPolicy
 }
 
 // GetManagementPolicies of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetManagementPolicies() xpv1.ManagementPolicies {
+func (mg *VirtualNpmRepository) GetManagementPolicies() xpv2.ManagementPolicies {
 	return mg.Spec.ManagementPolicies
 }
 
 // GetProviderConfigReference of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetProviderConfigReference() *xpv1.Reference {
+func (mg *VirtualNpmRepository) GetProviderConfigReference() *xpv2.Reference {
 	return mg.Spec.ProviderConfigReference
 }
 
-// GetPublishConnectionDetailsTo of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetPublishConnectionDetailsTo() *xpv1.PublishConnectionDetailsTo {
-	return mg.Spec.PublishConnectionDetailsTo
-}
-
 // GetWriteConnectionSecretToReference of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) GetWriteConnectionSecretToReference() *xpv1.SecretReference {
+func (mg *VirtualNpmRepository) GetWriteConnectionSecretToReference() *xpv2.SecretReference {
 	return mg.Spec.WriteConnectionSecretToReference
 }
 
 // SetConditions of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetConditions(c ...xpv1.Condition) {
+func (mg *VirtualNpmRepository) SetConditions(c ...xpv2.Condition) {
 	mg.Status.SetConditions(c...)
 }
 
 // SetDeletionPolicy of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetDeletionPolicy(r xpv1.DeletionPolicy) {
+func (mg *VirtualNpmRepository) SetDeletionPolicy(r xpv2.DeletionPolicy) {
 	mg.Spec.DeletionPolicy = r
 }
 
 // SetManagementPolicies of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetManagementPolicies(r xpv1.ManagementPolicies) {
+func (mg *VirtualNpmRepository) SetManagementPolicies(r xpv2.ManagementPolicies) {
 	mg.Spec.ManagementPolicies = r
 }
 
 // SetProviderConfigReference of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetProviderConfigReference(r *xpv1.Reference) {
+func (mg *VirtualNpmRepository) SetProviderConfigReference(r *xpv2.Reference) {
 	mg.Spec.ProviderConfigReference = r
 }
 
-// SetPublishConnectionDetailsTo of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetPublishConnectionDetailsTo(r *xpv1.PublishConnectionDetailsTo) {
-	mg.Spec.PublishConnectionDetailsTo = r
-}
-
 // SetWriteConnectionSecretToReference of this VirtualNpmRepository.
-func (mg *VirtualNpmRepository) SetWriteConnectionSecretToReference(r *xpv1.SecretReference) {
+func (mg *VirtualNpmRepository) SetWriteConnectionSecretToReference(r *xpv2.SecretReference) {
 	mg.Spec.WriteConnectionSecretToReference = r
 }
